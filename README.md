@@ -41,3 +41,10 @@ Abra `index.html` em um navegador moderno. Para avaliação fiel, use um servido
 Repositório de origem preservado: [Lvc4br/Projetos-PW-ETEC/tree/main/Sorveteria](https://github.com/Lvc4br/Projetos-PW-ETEC/tree/main/Sorveteria).
 
 A hospedagem mencionada na origem não é declarada como oficial ou verificada.
+
+
+## Relação com o TCC atual
+
+Projeto acadêmico de Programação Web, independente do TCC atual. Este repositório é preservado como histórico de aprendizagem e autoria; não representa módulo, código-base ou entrega do trabalho **“Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS”**.
+
+A documentação central e a proposta acadêmica estão em [Lab-Tecnico-Etec/lab-central](https://github.com/Lab-Tecnico-Etec/lab-central), especialmente a [proposta do TCC](https://github.com/Lab-Tecnico-Etec/lab-central/blob/main/projetos/tcc-etec/README.md) e o [catálogo de projetos](https://github.com/Lab-Tecnico-Etec/lab-central/blob/main/catalogo/PROJETOS.md).
